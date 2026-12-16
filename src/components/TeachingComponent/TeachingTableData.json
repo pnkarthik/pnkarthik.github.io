@@ -19,20 +19,30 @@
       "courseCode": "CS6660",
       "courseTitle": "Mathematical Foundations of Data Science",
       "courseLink": "#/teaching/MDS-Probability-2026",
-      "noOfStudents": "25",
-      "courseRating": "",
-      "instructorRating": "",
-      "feedback": ""
+      "noOfStudents": "24",
+      "courseRating": "4.59",
+      "instructorRating": "4.98",
+      "feedback": "./media/2026/CS6660/2026-CS6660-course-feedback.pdf"
+    },
+    {
+      "term": "Jul-Nov 2026",
+      "courseCode": "AI7010",
+      "courseTitle": "An Overview of Reinforcement Learning",
+      "courseLink": "#/teaching/Reinforcement-Learning-2026",
+      "noOfStudents": "17",
+      "courseRating": "4.72",
+      "instructorRating": "4.85",
+      "feedback": "./media/2026/AI3000/2026-AI7010-course-feedback.pdf"
     },
     {
       "term": "Jul-Nov 2026",
       "courseCode": "AI3000",
       "courseTitle": "Reinforcement Learning",
       "courseLink": "#/teaching/Reinforcement-Learning-2026",
-      "noOfStudents": "75",
-      "courseRating": "",
-      "instructorRating": "",
-      "feedback": ""
+      "noOfStudents": "65",
+      "courseRating": "4.37",
+      "instructorRating": "4.45",
+      "feedback": "./media/2026/AI3000/2026-AI3000-course-feedback.pdf"
     },
     {
       "term": "Jul-Nov 2026",

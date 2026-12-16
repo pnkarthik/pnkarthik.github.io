@@ -13,17 +13,6 @@
     "jointSupervision": "Jointly with <a href=\"https://people.iith.ac.in/pjampana/\" target=\"_blank\" rel=\"noopener noreferrer\">Dr. Phanindra Jampana</a>"
   },
     {
-    "fullName": "Mahvith Akshintala",
-    "department": "AI",
-    "batch": "2026",
-    "program": "Project Associate - I",
-    "duration": "Jul 2026 -",
-    "photo": "mahvith-akshintala.jpg",
-    "websiteLink": "https://www.linkedin.com/in/akshintala-venkata-mahvith-b425211a5/",
-    "role": "",
-    "jointSupervision": ""
-  },
-    {
     "fullName": "Deepshikha Urmaliya",
     "department": "AI",
     "batch": "2025",
@@ -82,6 +71,18 @@
 
   "alumniStudents": [
     {
+    "fullName": "Mahvith Akshintala",
+    "department": "AI",
+    "batch": "2026",
+    "program": "Project Associate - I",
+    "duration": "Jul-Dec 2026",
+    "photo": "mahvith-akshintala.jpg",
+    "websiteLink": "https://www.linkedin.com/in/akshintala-venkata-mahvith-b425211a5/",
+    "role": "Project Associate",
+    "jointSupervision": "",
+    "nextHop": "Ph.D. at Iowa State University"
+  },
+    {
       "fullName": "K A Midhunkumar",
       "program": "MTech (2-Year)",
       "batch": "2024",
@@ -110,7 +111,7 @@
   ],
 
   "alumni": [
-  {
+    {
     "fullName": "Shresth Sarthak Awasthi",
     "department": "CS",
     "program": "ANRF-PAIR",

@@ -4694,6 +4694,10 @@
       "courseDescription": "Welcome to CS6660! This is a graduate-level course on probability and linear algebra, tailored to professionals working in the industry and enrolled in the online <a href=\"https://cse.iith.ac.in/admissions/mtechInDataScience.html\" target=\"_blank\" className=\"addressTag\" rel=\"noopener noreferrer\">M.Tech in Data Science</a> program. The first part of the course (handled by Dr. <a href=\"https://karthikpn.com\" target=\"_blank\" rel=\"noopener noreferrer\">P. N. Karthik</a>) will deal an introduction to the modern theory of probability as expounded by Andrey Kolmogorov, while the second half (handled by Prof. <a href=\"https://sites.google.com/site/prataprameshwaryadav/\" target=\"_blank\" className=\"addressTag\" rel=\"noopener noreferrer\">Rameshwar Pratap</a>) will introduce the students to the fundamentals of linear algebra underpinning core problems in machine learning. See below for a comprehensive list of topics in probability that will be covered in the course.",
       "courseAnnouncements": [
         {
+          "date": "13 Nov 2026",
+          "content": "Quiz 03 to be conducted on 22 November 2026 (Sunday) from 14:00 hrs to 14:30 hrs via Moodle."
+        },
+        {
           "date": "03 Oct 2026",
           "content": "Lectures for the probability portion come to an end.<br />Mid-Term Exam will be conducted in two sessions: one on 18 Oct 2026 and the other on 25 Oct 2026.<br />Students may attend one of these sessions as per their convenience."
         },
@@ -4858,6 +4862,15 @@
                   "badgeDisplayName": "pdf"
                 }
               ]
+            },
+            {
+              "title": "<span>Practice Problems 05.</span>",
+              "badgesData": [
+                {
+                  "link": "./media/2026/CS6660/2026-CS6660-practice-problems-05.pdf",
+                  "badgeDisplayName": "pdf"
+                }
+              ]
             }
           ]
         },
@@ -4880,6 +4893,33 @@
                 {
                   "link": "./media/2026/CS6660/2026-CS6660-quiz-02.pdf",
                   "badgeDisplayName": "quiz"
+                }
+              ]
+            },
+            {
+              "title": "<span>Mid-Term Exam.</span>",
+              "badgesData": [
+                {
+                  "link": "./media/2026/CS6660/2026-CS6660-midterm-exam.pdf",
+                  "badgeDisplayName": "pdf"
+                }
+              ]
+            },
+            {
+              "title": "<span>Quiz 03.</span>",
+              "badgesData": [
+                {
+                  "link": "./media/2026/CS6660/2026-CS6660-quiz-03.pdf",
+                  "badgeDisplayName": "quiz"
+                }
+              ]
+            },
+            {
+              "title": "<span>Final Exam.</span>",
+              "badgesData": [
+                {
+                  "link": "./media/2026/CS6660/2026-CS6660-final-exam.pdf",
+                  "badgeDisplayName": "pdf"
                 }
               ]
             }

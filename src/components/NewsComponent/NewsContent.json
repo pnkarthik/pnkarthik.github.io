@@ -1,7 +1,24 @@
 [
   {
-    "date": "07 Oct 2026",
-    "content": "Attending <a href=\"https://sites.google.com/view/lps-2026\" target=\"_blank\" className=\"addressTag\" rel=\"noopener noreferrer\">LPS 2026</a> at IIT Kanpur during 30 Nov 2026 to 05 Dec 2026.",
+    "date": "16 Dec 2026",
+    "content": "Received an instructor rating of 4.45/5.0 for the course on <a href=\"https://karthikpn.com/#/teaching/Reinforcement-Learning-2026\" target=\"_blank\" className=\"addressTag\" rel=\"noopener noreferrer\">Reinforcement Learning (AI3000 and AI7010)</a> taught during Jul-Nov 2026.<br />Received an instructor rating of 4.98/5.0 for the course on <a href=\"https://karthikpn.com/#/teaching/MDS-Probability-2026\" target=\"_blank\" className=\"addressTag\" rel=\"noopener noreferrer\">Mathematical Foundations of Data Science (CS6660)</a> taught during Jul-Nov 2026.<br />My sincere thanks to all students who provided generous feedback on my instruction.",
+    "badgesData": [
+      {
+        "badgeName": "pdf",
+        "link": "./media/2026/AI3000/2026-AI3000-course-feedback.pdf",
+        "badgeDisplayName": "2026-AI3000-course-feedback"
+      },
+      {
+        "badgeName": "pdf",
+        "link": "./media/2026/AI7010/2026-AI7010-course-feedback.pdf",
+        "badgeDisplayName": "2026-AI7010-course-feedback"
+      },
+      {
+        "badgeName": "pdf",
+        "link": "./media/2026/CS6660/2026-CS6660-course-feedback.pdf",
+        "badgeDisplayName": "2026-CS6660-course-feedback"
+      }
+    ],
     "isArchived": false
   },
   {
@@ -17,12 +34,12 @@
   {
     "date": "22 Aug 2026",
     "content": "Co-teaching a 3-credit course on <em>Mathematical Foundations of Data Science</em> with Dr. <a href=\"https://sites.google.com/site/prataprameshwaryadav/\" target=\"_blank\" className=\"addressTag\" rel=\"noopener noreferrer\">Rameshwar Pratap</a>, for the industry professionals enrolled in the online <a href=\"https://cse.iith.ac.in/admissions/mtechInDataScience.html\" target=\"_blank\" className=\"addressTag\" rel=\"noopener noreferrer\">M.Tech in Data Science</a> program.<br />Visit the <a href=\"https://karthikpn.com/#/teaching/MDS-Probability-2026\" target=\"_blank\" className=\"addressTag\" rel=\"noopener noreferrer\">course webpage</a> for more details.",
-    "isArchived": false
+    "isArchived": true
   },
   {
     "date": "25 Jul 2026",
     "content": "Teaching <a href=\"https://karthikpn.com/#/teaching/Concentration-Inequalities-2026\" target=\"_blank\" className=\"addressTag\" rel=\"noopener noreferrer\">Concentration Inequalities</a> during Jul-Aug 2026 and <a href=\"https://karthikpn.com/#/teaching/Reinforcement-Learning-2026\" target=\"_blank\" className=\"addressTag\" rel=\"noopener noreferrer\">Reinforcement Learning</a> during Jul-Nov 2026.<br />Visit the respective course webpages for more details.",
-    "isArchived": false
+    "isArchived": true
   },
   {
     "date": "13 Jul 2026",
@@ -49,7 +66,7 @@
             "badgeDisplayName": "speakers-photo"
           }
         ],
-    "isArchived": false
+    "isArchived": true
   },
   {
     "date": "25 Jun 2026",
@@ -76,7 +93,7 @@
             "badgeDisplayName": "photo-03"
           }
         ],
-    "isArchived": false
+    "isArchived": true
   },
   {
     "date": "18 Jun 2026",
