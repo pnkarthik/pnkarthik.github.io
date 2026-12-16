@@ -4103,8 +4103,24 @@
       "courseDescription": "This course introduces the foundations of reinforcement learning, with emphasis on sequential decision-making under uncertainty. Topics include multi-armed bandits, Markov decision processes, dynamic programming, Monte Carlo methods, temporal-difference learning, value-function approximation, and policy-gradient methods. Students will learn to formulate reinforcement-learning problems, analyze core algorithms, and implement them in practical settings.",
       "courseAnnouncements": [
        {
+          "date": "13 Nov 2026",
+          "content": "The lectures for the course come to an end.<br />I am greatly indebted to all the TAs for their efforts, and to all the students who sat through the lectures very patiently."
+        },
+        {
+          "date": "30 Oct 2026",
+          "content": "Quiz 05 to be conducted on 07 Nov 2026 (Saturday) from 18:00 hrs to 19:00 hrs in LHC-13."
+        },
+        {
+          "date": "22 Sep 2026",
+          "content": "Quiz 03 and Quiz 04 to be conducted jointly on 11 Oct 2026 (Saturday) from 10:00 hrs to 12:15 hrs in CHE-LH1."
+        },
+        {
           "date": "21 Sep 2026",
           "content": "Lecture on 25 Sep 2026 (Friday) is cancelled due to OCS Career Fair.<br />As a means of compensating for the lectures lost on 15 Sep 2026 and 25 Sep 2026, all Tuesday lectures starting with the lecture on 29 Sep 2026 will begin early by 30 mins."
+        },
+        {
+          "date": "19 Sep 2026",
+          "content": "The Final Exam for the course will be conducted on 18 Nov 2026 (Wednesday) from 09:30 hrs to 11:45 hrs in LHC-06."
         },
         {
           "date": "15 Sep 2026",
@@ -4331,6 +4347,76 @@
                   "badgeDisplayName": "notes"
                 }
               ]
+            },
+            {
+              "title": "<span>Simulation with function approximation: policy value function approximation, state-action value function approximation, policy approximation, Monte Carlo methods for function approximation and simulation: starting-state Monte Carlo method.</span>",
+              "badgesData": [
+                {
+                  "badgeName": "notes",
+                  "link": "./media/2026/AI3000/2026-AI3000-lecture-20.pdf",
+                  "badgeDisplayName": "notes"
+                }
+              ]
+            },
+            {
+              "title": "<span>Temporal differencing with function approximation, semi-gradient methods, ${\\mathrm{TD}}(0)$ with policy value function approximation, $\\mathrm{TD}(\\gamma)$ with policy value function approximation, Q-learning with state-action value function approximation, Q-policy iteration.</span>",
+              "badgesData": [
+                {
+                  "badgeName": "notes",
+                  "link": "./media/2026/AI3000/2026-AI3000-lecture-21.pdf",
+                  "badgeDisplayName": "notes"
+                }
+              ]
+            },
+            {
+              "title": "<span>Policy space methods, policy gradients in episodic models (the REINFORCE algorithm), policy gradients in discounted models.</span>",
+              "badgesData": [
+                {
+                  "badgeName": "notes",
+                  "link": "./media/2026/AI3000/2026-AI3000-lecture-22.pdf",
+                  "badgeDisplayName": "notes"
+                }
+              ]
+            },
+            {
+              "title": "<span>Actor-critic methods, advantage function, online actor-critic algorithm for discounted models, batch actor-critic algorithm, multi-armed bandits: preliminaries and basic ingredients, regret minimisation in bandits.</span>",
+              "badgesData": [
+                {
+                  "badgeName": "notes",
+                  "link": "./media/2026/AI3000/2026-AI3000-lecture-23.pdf",
+                  "badgeDisplayName": "notes"
+                }
+              ]
+            },
+            {
+              "title": "<span>Example calculation of regret under the uniform arm selection policy, sub-Gaussian distributions and their concentration properties, the Explore-then-Commit (ETC) algorithm and its regret analysis.</span>",
+              "badgesData": [
+                {
+                  "badgeName": "notes",
+                  "link": "./media/2026/AI3000/2026-AI3000-lecture-24.pdf",
+                  "badgeDisplayName": "notes"
+                }
+              ]
+            },
+            {
+              "title": "<span>The upper confidence bound (UCB) algorithm and its regret analysis, instance-dependent regret lower bound.</span>",
+              "badgesData": [
+                {
+                  "badgeName": "notes",
+                  "link": "./media/2026/AI3000/2026-AI3000-lecture-25.pdf",
+                  "badgeDisplayName": "notes"
+                }
+              ]
+            },
+            {
+              "title": "<span>Some future research directions in RL and multi-armed bandits, acknowledgements.</span>",
+              "badgesData": [
+                {
+                  "badgeName": "notes",
+                  "link": "./media/2026/AI3000/2026-AI3000-lecture-26.pdf",
+                  "badgeDisplayName": "notes"
+                }
+              ]
             }
           ]
         },
@@ -4476,6 +4562,66 @@
                 {
                   "badgeName": "notes",
                   "link": "./media/2026/AI3000/2026-AI3000-practice-problems-03.pdf",
+                  "badgeDisplayName": "pdf"
+                }
+              ]
+            },
+            {
+              "title": "<span>Practice Problems 04</span>",
+              "badgesData": [
+                {
+                  "badgeName": "notes",
+                  "link": "./media/2026/AI3000/2026-AI3000-practice-problems-04.pdf",
+                  "badgeDisplayName": "pdf"
+                }
+              ]
+            },
+            {
+              "title": "<span>Quiz 03.</span>",
+              "badgesData": [
+                {
+                  "badgeName": "notes",
+                  "link": "./media/2026/AI3000/2026-AI3000-quiz-03.pdf",
+                  "badgeDisplayName": "pdf"
+                }
+              ]
+            },
+            {
+              "title": "<span>Quiz 04.</span>",
+              "badgesData": [
+                {
+                  "badgeName": "notes",
+                  "link": "./media/2026/AI3000/2026-AI3000-quiz-04.pdf",
+                  "badgeDisplayName": "pdf"
+                }
+              ]
+            },
+            {
+              "title": "<span>Quiz 05.</span>",
+              "badgesData": [
+                {
+                  "badgeName": "notes",
+                  "link": "./media/2026/AI3000/2026-AI3000-quiz-05.pdf",
+                  "badgeDisplayName": "pdf"
+                }
+              ]
+            },
+            {
+              "title": "<span>Quiz 06.</span>",
+              "badgesData": [
+                {
+                  "badgeName": "notes",
+                  "link": "./media/2026/AI3000/2026-AI3000-quiz-06.pdf",
+                  "badgeDisplayName": "pdf"
+                }
+              ]
+            },
+            {
+              "title": "<span>Final Exam.</span>",
+              "badgesData": [
+                {
+                  "badgeName": "notes",
+                  "link": "./media/2026/AI3000/2026-AI3000-final-exam.pdf",
                   "badgeDisplayName": "pdf"
                 }
               ]
